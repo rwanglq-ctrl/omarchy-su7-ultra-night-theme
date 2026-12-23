@@ -1,7 +1,7 @@
 # SU7 Ultra·暮 Night
 
 以小米 SU7 Ultra 暮色时刻官方大片为基调的深色主题：赛道蓝调为底、日落暖金为点、
-车身黄为强调。壁纸：赛道黄昏、沙漠日落、海岸金晖。
+车身黄为强调。壁纸：赛道黄昏、沙漠日落、海岸金晖、城市街头、聚光黄车、雪山黄昏。
 
 ![preview](preview.png)
 
@@ -16,6 +16,9 @@ omarchy theme install https://github.com/rwanglq-ctrl/omarchy-su7-ultra-night-th
 1. `1-sai-dao-huang-hun.jpg` — SU7 Ultra 赛道黄昏（官方宣传图）
 2. `2-sha-mo-ri-luo.jpg` — SU7 Ultra 沙漠公路日落（官方宣传图）
 3. `3-hai-an-jin-hui.jpg` — SU7 Ultra 海岸悬崖公路金晖（官方宣传图）
+4. `4-cheng-shi-jie-tou.jpg` — SU7 Ultra 城市街头（官方宣传图）
+5. `5-ju-guang-huang-che.jpg` — SU7 Ultra 聚光灯下的闪电黄（官方宣传图）
+6. `6-xue-shan-huang-hun.jpg` — SU7 Ultra 雪山黄昏双车（官方宣传图）
 
 `unlock.png` 取材自 SU7 Ultra Prototype 官方图（黑底漂移）。
 
