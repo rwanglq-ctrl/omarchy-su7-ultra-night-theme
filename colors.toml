@@ -1,0 +1,31 @@
+# SU7 Ultra·暮 Night — 赛道蓝调为底、日落暖金为点、车身黄为强调。
+mode = "dark"
+accent = "#E0B22B"
+selection = "#2C3242"
+muted = "#6B7280"
+
+background = "#151821"
+dark_background = "#0E1119"
+darker_background = "#080A10"
+lighter_background = "#20242F"
+
+foreground = "#E2E4E9"
+dark_foreground = "#8B909C"
+light_foreground = "#C4C8D2"
+bright_foreground = "#F2F3F6"
+
+red = "#D96A5B"
+yellow = "#E0B22B"
+orange = "#D98A3E"
+green = "#7FA88C"
+cyan = "#6FA8C4"
+blue = "#7B95CE"
+magenta = "#B98BC4"
+brown = "#A8926B"
+
+bright_red = "#E58577"
+bright_yellow = "#EBC45A"
+bright_green = "#98BFA5"
+bright_cyan = "#8FC1D6"
+bright_blue = "#9AB2E0"
+bright_magenta = "#CBA4D4"
